@@ -1,6 +1,6 @@
 # Team 04
 
-## Mentor : Prof. Uma Patil Hombal.
+## Mentor : Prof. Uma Patil 
 
 
 <img src="https://user-images.githubusercontent.com/105476325/168780984-ec369273-8a3a-45d8-9a30-d9de12b38184.jpeg" width=250 height=300>
