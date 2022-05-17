@@ -6,7 +6,7 @@
 <img src="https://user-images.githubusercontent.com/105476325/168780984-ec369273-8a3a-45d8-9a30-d9de12b38184.jpeg" width=250 height=300>
 
 ### Need Statement
-A civil contractor wants a machine thats separates granules from fine particles(Sand Sieving for Construction).
+A civil contractor wants a machine that separates granules from fine particles(Sand Sieving for Construction).
 
 ###  About Team
 |Sl no|Name|Branch|Address|Hobbies|Photo|
