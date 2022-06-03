@@ -1,14 +1,14 @@
 # Team 04
 
-## Mentor : Prof. Uma Patil 
+###  Mentor : Prof. Uma Patil 
 
 
 <img src="https://user-images.githubusercontent.com/105476325/168780984-ec369273-8a3a-45d8-9a30-d9de12b38184.jpeg" width=250 height=300>
 
-### Need Statement
+## Need Statement
 A civil contractor wants a machine that separates granules from fine particles(Sand Sieving for Construction).
 
-###  About Team
+##  About Team
 |Sl no|Name|Branch|Address|Hobbies|Photo|
 |-----|----|------|-------|-------|-----|
 |1|Anurag M K|EC|Kalika Nagar,Mudhol|Playing Games|<img src="https://user-images.githubusercontent.com/105476325/168466984-401cf107-f721-42b0-affd-6d64b65f7f73.jpeg" width=150 height=200>|
