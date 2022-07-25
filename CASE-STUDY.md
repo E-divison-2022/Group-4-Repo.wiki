@@ -20,8 +20,7 @@ Information about the user is stored in this app,including what prescriptions th
   3.If the user information is shared the company should be responsible for there privacy
 
 ### 3.Mention which solution did you choose? Justify by relating it to NSPE canons/code of ethics?
-    I choose the sol(3) because Marcus and his company is responsible for their privacy.
-   Connon4: Engineers shall act in professional matters for each empleyer or client as faithful agents or trust's and shall avoid confliets
+   I choose the sol(3) because Marcus and his company is responsible for their privacy.(Connon4) Engineers shall act in professional matters for each empleyer or client as faithful agents or trust's and shall avoid confliets
    
   
 
