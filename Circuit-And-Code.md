@@ -1,4 +1,4 @@
-# Code
+### # Code
 
 const int pwm = 2 ; //initializing pin 2 as pwm
 
@@ -50,3 +50,22 @@ void loop() {
 
 ## Circuit
 <img src="https://user-images.githubusercontent.com/105476353/186102510-79e95383-44e4-46c6-ba7c-43a324440bd8.png" weidth=600 height=600>
+
+
+### Cost
+  |SL.NO|Components|Quantity|Cost|
+  |-----|----------|--------|----|
+|1| Motor|01|200|
+|2|Realy|01|200|
+|3|Sieve|01|220|
+|4|Roller|04|140|
+|5|Arduino and Connector|01|590|
+|6|Gear's|02|230|
+|7|Adaptor|01|150|
+|8|Jack|01|20|
+|9|Paint|01|170|
+|10|Dummy Wheel|01|40|
+
+#### Total Cost
+   Total cost=1,960
+
