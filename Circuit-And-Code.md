@@ -56,9 +56,9 @@ void loop() {
   |SL.NO|Components|Quantity|Cost|
   |-----|----------|--------|----|
 |1| Motor|01|200|
-|2|Realy|01|200|
+|2|Relay|01|200|
 |3|Sieve|01|220|
-|4|Roller|04|140|
+|4|Wheels|04|140|
 |5|Arduino and Connector|01|590|
 |6|Gear's|02|230|
 |7|Adaptor|01|150|
