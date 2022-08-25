@@ -4,7 +4,7 @@ Information about the user is stored in this app , including what prescriptions 
   The marketing department requests marcus supply them with customer-specific information so they can better target ads and app suggestion to the users. Marcus understands that he is part of a company ,but also feels that the privacy of the app users should be protected. Additionally , Marcus feels that as an engineer ,he should be responsible to those who use his technology.
   How does Marcus determine how much of the user's information should be shared with marketing? is this an ethical use of information or a violation of the user's privacy?
 
-                       ## Resolving the Case Study
+                                              Resolving the Case Study
 
 1.What is the Ethical Dilemma in the Case Study?
 
