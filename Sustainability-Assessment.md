@@ -9,7 +9,7 @@ Yearly money spent = 164.25x4 = 657 rupees
 
 Yearly carbon footprint= 164.25x0.82= 134.685 kg of CO2
 
-LED bulb
+## LED bulb
 12W for 4 hours
 
 Total usage in a day= 12x4=48wh =0.048Kw
@@ -18,7 +18,7 @@ Yearly usage = 0.048x365= 17.52 Kwh
 
 Yearly carbon footprint= 17.52x0.82= 14.36kg of CO2
 
-Transportation
+## Transportation
 No. of Km travellor in a dayNo= 8km
 
 Mileage of bike= 78km/L
@@ -29,7 +29,7 @@ Petrol cost= 100Rs/L Cost= 37.43x100=3743
 
 CO2 emitter= 37.43x2.2325= 84.2015kg of CO2
 
-Laptop
+## Laptop
 50W for 3 hours
 
 Total usage in a day= 50x3= 150Kwh
@@ -40,7 +40,7 @@ Yearly money spent = 54.75x4= 219 rupees
 
 Yearly carbon footprint= 54.75x0.82=44.89 Kg of CO2
 
-Smartphones
+## Smartphones
 3W for 4 hours
 
 Total usage in a day= 3x4= 12wh= 0.012 Kwh
@@ -51,9 +51,9 @@ Yearly money spent = 13.14x0.82= 52.56 rupees
 
 Yearly carbon footprint=13.14x0.82= 10.774 Kg of CO2
 
-Cooking
+## Cooking
 
-Pressure cooker
+## Pressure cooker
 Time taken= 25 min
 
 Time taken in hours= 0.42 hours
