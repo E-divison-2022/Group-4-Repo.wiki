@@ -61,7 +61,7 @@ void loop() {
 |4|Wheels|04|140|
 |5|Arduino and Connector|01|590|
 |6|Gear's|02|230|
-|7|Adaptor(12v,5v)|02|300|
+|7|Adaptor(12V,5V)|02|300|
 |8|Jack|01|20|
 |9|Paint|01|170|
 |10|Dummy Wheel|01|40|
